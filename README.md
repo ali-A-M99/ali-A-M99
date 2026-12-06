@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-I'm a student working toward a degree in **mechatronics engineering**, where mechanics, electronics and software meet. I learn by building: I write the firmware, wire the circuits and 3D print the parts for my own robots.
+I'm a high school student aiming to study **mechatronics engineering**, where mechanics, electronics and software meet. I learn by building: I write the firmware, wire the circuits and 3D print the parts for my own robots.
 
 ## 🏆 Achievements
 
