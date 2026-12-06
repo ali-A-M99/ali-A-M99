@@ -23,6 +23,7 @@ I'm a student working toward a degree in **mechatronics engineering**, where mec
 
 - **🥇 1st place, Science Technical Supervision Competition** (governorate level), 2023–2024
 - **🌍 Participant, Global Health and Leadership Conference (GHLC) at Harvard**, where I worked on a community health project
+- **🎓 Admitted to the FGS Summer Program 2026**
 
 ## 🔭 What I'm working on
 
