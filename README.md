@@ -38,7 +38,7 @@ I'm a high school student aiming to study **mechatronics engineering**, where me
 | --- | --- | --- |
 | [**Arduino fundamentals and actuators**](https://github.com/ali-A-M99/Arduino-Fundamentals-Actuators) | Five sketches, from blinking an LED to driving two DC motors in both directions through an L298N driver. | Arduino Uno, servo, L298N, DC motors |
 | [**Sensors and data processing**](https://github.com/ali-A-M99/Sensors-Data-Processing) | Measuring distance with ultrasound: timing the echo, converting it to centimetres and detecting failed readings. | Arduino Uno, HC-SR04 |
-| [**16x2 I2C LCD**](https://github.com/ali-A-M99/LCD-PROJECT-Liquid-Crystal-Display-) | Showing text on a character LCD over I2C with two signal wires, plus a scanner that finds the display's address. | Arduino Uno, 1602 LCD, PCF8574 I2C backpack |
+| [**16x2 I2C LCD**](https://github.com/ali-A-M99/I2C-LCD-Display) | Showing text on a character LCD over I2C with two signal wires, plus a scanner that finds the display's address. | Arduino Uno, 1602 LCD, PCF8574 I2C backpack |
 
 Every project has wiring tables, step-by-step instructions, and an automatic compile check that runs on each change.
 
